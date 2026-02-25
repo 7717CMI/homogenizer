@@ -1,28 +1,56 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Product Type": {
+      "High-Pressure Homogenizers": {
+        "Piston / Plunger Homogenizers": {},
+        "Single-Stage Systems": {},
+        "Two-Stage Systems": {},
+        "Continuous High-Pressure Systems": {}
+      },
+      "Inline Homogenizers (In-Process Systems)": {
+        "Inline Rotor-Stator Homogenizers": {},
+        "Inline High-Shear Mixers": {},
+        "Pipeline Emulsification Systems": {}
+      },
+      "Ultrasonic Homogenizers": {
+        "Probe Sonicators": {},
+        "Cup Horn Systems": {},
+        "Flow-Through Ultrasonic Systems": {}
+      },
+      "Rotor-Stator (Batch) Homogenizers": {
+        "Bench-Top Homogenizers": {},
+        "Handheld Homogenizers": {},
+        "Batch High-Shear Mixers": {}
+      },
+      "Bead Mill Homogenizers": {
+        "Micro Bead Homogenizers": {},
+        "Horizontal Bead Mills": {}
+      },
+      "Cell Lysis Systems": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Scale of Operation": {
+      "Laboratory Scale": {},
+      "Pilot Scale": {},
+      "Industrial Scale": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Application": {
+      "Emulsification": {},
+      "Cell Disruption": {},
+      "Particle Size Reduction": {},
+      "Nano-Dispersion": {},
+      "Suspension Stabilization": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By End-Use Industry": {
+      "Food & Beverage": {},
+      "Pharmaceuticals": {},
+      "Biotechnology": {},
+      "Cosmetics & Personal Care": {},
+      "Chemical Processing": {},
+      "Academic & Research Institutes": {}
+    },
+    "By Distribution Channel": {
+      "Direct": {},
+      "Indirect (Via. Distributors)": {}
     },
     "By Region": {
       "North America": {
